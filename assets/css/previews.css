@@ -1,0 +1,207 @@
+/* ==========================================================================
+   previews.css · real project screenshots (featured windows + LifeDrop stage)
+   Loaded after sections.css, before responsive.css and theme.css
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Featured cards · framed real-app screenshots on a soft mat
+   -------------------------------------------------------------------------- */
+.featured-preview {
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(80% 80% at 88% 8%, rgba(255, 255, 255, 0.62), transparent 60%),
+    radial-gradient(rgba(16, 26, 28, 0.11) 1px, transparent 1.2px) 0 0 / 18px 18px,
+    #e2eee8;
+}
+.featured-card:nth-child(even) .featured-preview {
+  background:
+    radial-gradient(80% 80% at 88% 8%, rgba(255, 255, 255, 0.58), transparent 60%),
+    radial-gradient(rgba(16, 26, 28, 0.1) 1px, transparent 1.2px) 0 0 / 18px 18px,
+    #f7e5d8;
+}
+
+.featured-shot {
+  position: relative;
+  width: 100%;
+  margin: 0;
+}
+.featured-shot-window {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10.6;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #131c1e;
+  box-shadow:
+    0 38px 64px -34px rgba(9, 22, 20, 0.62),
+    0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+.featured-shot-window .shot img { transition: transform 0.9s var(--ease); }
+.featured-card:hover .featured-shot-window .shot img { transform: scale(1.035); }
+
+.shot-badge {
+  position: absolute;
+  left: 16px;
+  bottom: -15px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--ink-soft);
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.015em;
+  line-height: 1.2;
+  white-space: nowrap;
+  box-shadow: 0 18px 28px -20px rgba(16, 26, 28, 0.6);
+}
+.shot-badge-dot {
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 0 3px rgba(44, 154, 110, 0.18);
+}
+
+/* --------------------------------------------------------------------------
+   LifeDrop · real Android welcome screen presented in a branded stage
+   -------------------------------------------------------------------------- */
+.life-stage {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3cqw;
+  overflow: hidden;
+  padding: 0 5.4cqw;
+  color: #fff;
+  isolation: isolate;
+  background:
+    radial-gradient(78% 96% at 86% 12%, rgba(255, 138, 158, 0.36), transparent 58%),
+    radial-gradient(72% 84% at 4% 98%, rgba(255, 255, 255, 0.13), transparent 56%),
+    linear-gradient(140deg, #450616 0%, #780b27 48%, #9b1035 100%);
+}
+.life-stage::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  right: 9cqw;
+  width: 64cqw;
+  aspect-ratio: 1;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 3.2cqw rgba(255, 255, 255, 0.045),
+    0 0 0 6.6cqw rgba(255, 255, 255, 0.03);
+  transform: translate(34%, -50%);
+  pointer-events: none;
+}
+.life-stage::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.13) 1px, transparent 1.2px);
+  background-size: 2.2cqw 2.2cqw;
+  -webkit-mask-image: linear-gradient(115deg, #000 0%, transparent 52%);
+  mask-image: linear-gradient(115deg, #000 0%, transparent 52%);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.life-copy {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(6px, 1.35cqw, 12px);
+  min-width: 0;
+  max-width: 64%;
+}
+.life-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: clamp(7px, 1.35cqw, 11px);
+  font-size: clamp(1rem, 4.2cqw, 1.72rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  color: #fff;
+}
+.life-drop {
+  flex: none;
+  width: 0.68em;
+  height: 0.68em;
+  margin-left: 0.08em;
+  border-radius: 0 50% 50% 50%;
+  background: #fff;
+  box-shadow: 0 0.18em 0.5em rgba(0, 0, 0, 0.32);
+  transform: rotate(-45deg);
+}
+.life-tagline {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", "Geeza Pro", Arial, sans-serif;
+  font-size: clamp(1rem, 4.4cqw, 1.82rem);
+  font-weight: 700;
+  line-height: 1.35;
+  color: #ffe2e9;
+  text-shadow: 0 0.12em 0.5em rgba(40, 0, 10, 0.35);
+}
+.life-caption {
+  max-width: 25ch;
+  margin: 0;
+  font-size: clamp(0.66rem, 1.95cqw, 0.84rem);
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.76);
+}
+.life-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 2px; }
+.life-tags span {
+  padding: 4px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  font-family: var(--font-mono);
+  font-size: clamp(0.52rem, 1.55cqw, 0.63rem);
+  line-height: 1.3;
+  color: rgba(255, 255, 255, 0.9);
+  white-space: nowrap;
+}
+
+.life-phone {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  height: 86%;
+  aspect-ratio: 720 / 1600;
+  padding: 0.85cqw;
+  border-radius: 3.6cqw;
+  background: #17070c;
+  box-shadow:
+    0 4.5cqw 6.5cqw -2.2cqw rgba(20, 0, 8, 0.7),
+    0 0 0 1px rgba(255, 255, 255, 0.14),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  transform: rotate(2.2deg);
+  transition: transform 0.6s var(--ease);
+}
+.project-card:hover .life-phone { transform: rotate(0deg) translateY(-4px); }
+.life-phone img {
+  width: 100%;
+  height: 100%;
+  border-radius: 2.85cqw;
+  object-fit: cover;
+  object-position: top center;
+}
+
+@container (max-width: 400px) {
+  .life-caption { display: none; }
+  .life-copy { max-width: 66%; }
+}

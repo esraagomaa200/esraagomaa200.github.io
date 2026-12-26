@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Esraa Gomaa — Front-End Developer &amp; Creative Thinker</title>
+  <meta name="description" content="Portfolio of Esraa Gomaa — Front-End Developer and Creative Thinker building fast, human-centered web experiences with React, thoughtful design and AI-assisted workflows.">
+  <meta name="author" content="Esraa Gomaa">
+  <meta name="theme-color" content="#F6F1E8">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var theme = "light";
+      try {
+        var saved = localStorage.getItem("esraa-theme");
+        if (saved === "dark" || saved === "light") {
+          theme = saved;
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+          theme = "dark";
+        }
+      } catch (e) {}
+      root.setAttribute("data-theme", theme);
+      if (theme === "dark") {
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", "#111716");
+      }
+    })();
+  </script>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Esraa Gomaa — Front-End Developer &amp; Creative Thinker">
+  <meta property="og:description" content="I turn ideas into fast, thoughtful web experiences — with clean code, a designer's eye and a little AI magic.">
+  <meta property="og:image" content="assets/images/esraa-portrait.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/images/esraa-portrait.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="assets/css/base.css?v=4">
+  <link rel="stylesheet" href="assets/css/sections.css?v=4">
+  <link rel="stylesheet" href="assets/css/previews.css?v=4">
+  <link rel="stylesheet" href="assets/css/responsive.css?v=4">
+  <link rel="stylesheet" href="assets/css/theme.css?v=4">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Esraa Gomaa Abd-Elaziz",
+    "jobTitle": "Front-End Developer",
+    "email": "mailto:esraagomaaabdelaziz@gmail.com",
+    "telephone": "+201225929912",
+    "address": { "@type": "PostalAddress", "addressLocality": "Damietta", "addressCountry": "EG" },
+    "alumniOf": "Port Said University",
+    "knowsAbout": ["React.js", "JavaScript", "HTML5", "CSS3", "Tailwind CSS", "Node.js", "Express", "Python", "UI/UX Design"],
+    "sameAs": [
+      "https://github.com/esraagomaa200",
+      "https://www.linkedin.com/in/esraagomaa20/",
+      "https://www.instagram.com/esraa_gomaa_11"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- SVG icon sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.17c-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></g></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></g></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></g></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.99-5.54 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.2 4 14.99 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16"/><path d="M4 16h16"/></g></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></g></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4L12 3Z"/><path d="M19 15l.7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7L19 15Z"/></g></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></g></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></g></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 7 5 5-5 5"/><path d="M12 17h7"/></g></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/><path d="M22 10v6"/></g></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></g></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></g></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></g></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></g></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></g></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></g></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></g></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></g></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></g></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.1M12 19.3v2.1M4.7 4.7l1.5 1.5M17.8 17.8l1.5 1.5M2.6 12h2.1M19.3 12h2.1M4.7 19.3l1.5-1.5M17.8 6.2l1.5-1.5"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.2A8.6 8.6 0 0 1 9.8 3.6a.5.5 0 0 0-.6-.6A9.4 9.4 0 1 0 21 14.8a.5.5 0 0 0-.6-.6Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="#top" aria-label="Esraa Gomaa — back to top">
+        <span class="logo-word">esraa</span><span class="logo-dot">.</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#work">Work</a>
+        <a class="nav-link" href="#journey">Journey</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+        </button>
+        <a class="btn btn-dark btn-sm nav-cta" href="#contact">
+          Let's talk
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true" inert>
+    <div class="container mobile-menu-top">
+      <a class="logo" href="#top" aria-label="Esraa Gomaa — back to top">
+        <span class="logo-word">esraa</span><span class="logo-dot">.</span>
+      </a>
+      <div class="mobile-menu-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+        </button>
+        <button class="menu-close" id="menu-close" type="button" aria-label="Close menu">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a href="#about"><span>01</span> About</a>
+      <a href="#skills"><span>02</span> Skills</a>
+      <a href="#services"><span>03</span> Services</a>
+      <a href="#work"><span>04</span> Work</a>
+      <a href="#journey"><span>05</span> Journey</a>
+      <a href="#contact"><span>06</span> Contact</a>
+    </nav>
+    <div class="container mobile-menu-foot">
+      <a class="btn btn-accent" href="assets/files/Esraa_Gomaa_CV.pdf" download>
+        <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+        Download CV
+      </a>
+      <div class="mobile-socials">
+        <a href="https://github.com/esraagomaa200" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+        <a href="https://www.linkedin.com/in/esraagomaa20/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg></a>
+        <a href="https://www.instagram.com/esraa_gomaa_11" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+        <a href="mailto:esraagomaaabdelaziz@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">
+            <span class="status-dot" aria-hidden="true"></span>
+            Hi, I'm <strong>Esraa Gomaa</strong> — Front-End Developer
+          </p>
+          <h1>
+            <span class="h1-line">Front-end craft</span>
+            <em>with a <span class="h1-accent">designer’s eye.</span></em>
+          </h1>
+          <p class="hero-lead">
+            I turn ideas into fast, thoughtful web experiences — blending React, clean code and a sharp eye for design, with AI tools in my workflow when they make the product smarter.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="#work">
+              Explore my work
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+            </a>
+            <a class="btn btn-outline" href="assets/files/Esraa_Gomaa_CV.pdf" download>
+              <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+              Download CV
+            </a>
+          </div>
+
+          <dl class="hero-stats" aria-label="Quick facts">
+            <div class="stat">
+              <dt class="stat-label">Projects built</dt>
+              <dd class="stat-num"><span class="count" data-count="8">08</span></dd>
+            </div>
+            <div class="stat">
+              <dt class="stat-label">Certificates &amp; hackathons</dt>
+              <dd class="stat-num"><span class="count" data-count="8">08</span></dd>
+            </div>
+            <div class="stat">
+              <dt class="stat-label">Languages spoken</dt>
+              <dd class="stat-num"><span class="count" data-count="3">03</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" data-parallax>
+          <div class="portrait-wrap">
+            <img src="assets/images/esraa-portrait.webp" alt="Portrait of Esraa Gomaa smiling in a beige hijab and dark blazer" width="564" height="773" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="section-label"><span class="label-num">01</span> About me</p>
+            <h2>Curious by nature.<br><em>Builder by habit.</em></h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story" data-reveal>
+            <p class="lead">
+              I'm a Front-End Developer and a Management Technology &amp; Information Systems student at Port Said University — fascinated by how an idea becomes a product people genuinely enjoy using.
+            </p>
+            <p>
+              My journey began with a simple question: how do ideas turn into real products? That curiosity pulled me into programming, problem-solving and design — and I haven't stopped since. I build with Python and C++, sharpen my logic through competitive programming and ICPC preparation, and bring ideas to life on the front end with React and modern CSS.
+            </p>
+            <p>
+              On the creative side, I blend technology with visual storytelling — designing digital media and graphic content that communicates ideas in a way people remember. I also use AI tools as part of my workflow to boost productivity, explore ideas faster and deliver smarter results across development and design.
+            </p>
+            <blockquote class="about-quote">
+              “I don't just learn — I apply. I don't just build projects — <em>I build solutions.</em>”
+            </blockquote>
+          </div>
+
+          <aside class="about-facts" data-reveal aria-label="At a glance">
+            <p class="facts-title"><svg class="icon" aria-hidden="true"><use href="#i-sparkle"></use></svg> At a glance</p>
+
+            <div class="fact">
+              <span class="fact-icon" aria-hidden="true"><svg class="icon"><use href="#i-pin"></use></svg></span>
+              <div>
+                <p class="fact-label">Based in</p>
+                <p class="fact-value">Damietta, Egypt <span>· open to remote</span></p>
+              </div>
+            </div>
+            <div class="fact">
+              <span class="fact-icon" aria-hidden="true"><svg class="icon"><use href="#i-cap"></use></svg></span>
+              <div>
+                <p class="fact-label">Education</p>
+                <p class="fact-value">B.Sc. Management Technology &amp; Information Systems <span>· Port Said University, 2023–2027</span></p>
+              </div>
+            </div>
+            <div class="fact">
+              <span class="fact-icon" aria-hidden="true"><svg class="icon"><use href="#i-code"></use></svg></span>
+              <div>
+                <p class="fact-label">Focus</p>
+                <p class="fact-value">Front-End Development <span>· React, UI &amp; AI-assisted workflows</span></p>
+              </div>
+            </div>
+            <div class="fact">
+              <span class="fact-icon" aria-hidden="true"><svg class="icon"><use href="#i-globe"></use></svg></span>
+              <div>
+                <p class="fact-label">Languages</p>
+                <p class="fact-value">Arabic <span>(native)</span> · English <span>(very good)</span> · German <span>(A1, in progress)</span></p>
+              </div>
+            </div>
+            <div class="fact">
+              <span class="fact-icon" aria-hidden="true"><svg class="icon"><use href="#i-heart"></use></svg></span>
+              <div>
+                <p class="fact-label">Beyond code</p>
+                <p class="fact-value">ICPC prep · Creative media · Graphic design</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="section-label"><span class="label-num">02</span> Toolkit</p>
+            <h2>Tools I use to <em>make ideas real.</em></h2>
+          </div>
+          <p class="section-intro">
+            A practical stack built through real projects, team collaborations and a steady habit of learning by doing.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card skill-card--wide skill-card--ink" data-reveal>
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-code"></use></svg></span>
+              <h3>Frontend</h3>
+            </div>
+            <p class="skill-note">Interfaces that feel alive — responsive, accessible and smooth.</p>
+            <ul class="chips chips--dark">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React.js</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-reveal>
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-pen"></use></svg></span>
+              <h3>Styling</h3>
+            </div>
+            <ul class="chips">
+              <li>Tailwind CSS</li><li>Bootstrap</li><li>Responsive Design</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-reveal>
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-terminal"></use></svg></span>
+              <h3>Backend</h3>
+            </div>
+            <ul class="chips">
+              <li>Node.js</li><li>Express</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card--half" data-reveal>
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-briefcase"></use></svg></span>
+              <h3>Tools &amp; libraries</h3>
+            </div>
+            <ul class="chips">
+              <li>Git</li><li>GitHub</li><li>Vite</li><li>React Router</li><li>Recharts</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card--half" data-reveal>
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-bolt"></use></svg></span>
+              <h3>Programming &amp; CS</h3>
+            </div>
+            <ul class="chips">
+              <li>Python</li><li>C++</li><li>Data Structures</li><li>Algorithms</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="skills-foot">
+          <div class="soft-panel" data-reveal>
+            <p class="panel-title">How I work</p>
+            <ul class="soft-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg> Teamwork</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-message"></use></svg> Communication</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-target"></use></svg> Problem Solving</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg> Time Management</li>
+            </ul>
+          </div>
+
+          <div class="lang-panel" data-reveal>
+            <p class="panel-title">Languages</p>
+            <div class="langs">
+              <div class="lang">
+                <div class="lang-top"><b>Arabic</b><span>Native</span></div>
+                <div class="lang-bar" aria-hidden="true"><span style="width:100%"></span></div>
+              </div>
+              <div class="lang">
+                <div class="lang-top"><b>English</b><span>Very good</span></div>
+                <div class="lang-bar" aria-hidden="true"><span style="width:82%"></span></div>
+              </div>
+              <div class="lang">
+                <div class="lang-top"><b>German</b><span>A1 · in progress</span></div>
+                <div class="lang-bar" aria-hidden="true"><span class="bar-accent" style="width:24%"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="skills-extra" data-reveal>
+          <strong>Project-tested with:</strong> FastAPI · SQLite · MongoDB · Firebase · Flutter &amp; Dart · Gemini · Qdrant
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="section-label"><span class="label-num">03</span> What I do</p>
+            <h2>Good interfaces feel <em>effortless.</em></h2>
+          </div>
+          <p class="section-intro">
+            I combine design thinking with solid front-end engineering to build websites that look sharp, load fast and stay easy to maintain.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" data-reveal>
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-pen"></use></svg></span>
+              <span class="service-num">01 / 03</span>
+            </div>
+            <h3>Web Design</h3>
+            <p>Modern, responsive designs focused on user experience, visual balance and clear structure — a digital presence that feels like your brand.</p>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-bolt"></use></svg></span>
+              <span class="service-num">02 / 03</span>
+            </div>
+            <h3>Fast Performance</h3>
+            <p>Optimized websites with quick loading, smooth interactions and efficient performance, so every visit feels seamless from the first click.</p>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-code"></use></svg></span>
+              <span class="service-num">03 / 03</span>
+            </div>
+            <h3>Clean Code</h3>
+            <p>Organized, maintainable code following best practices — built for scalability, readability and long-term stability, not just for launch day.</p>
+          </article>
+        </div>
+
+        <div class="services-foot" data-reveal>
+          <p><strong>Have a project in mind?</strong> I'd love to hear what you're building.</p>
+          <a class="link-arrow" href="#contact">
+            Let's talk about it
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section work" id="work">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="section-label"><span class="label-num">04</span> Selected work</p>
+            <h2>Work that solves <em>real problems.</em></h2>
+          </div>
+          <div class="section-side">
+            <p>From AI health tools to storefronts and mobile apps — eight projects, each built to make someone's day a little easier.</p>
+            <a class="link-ink" href="https://github.com/esraagomaa200" target="_blank" rel="noopener noreferrer">
+              More on GitHub
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="featured-list">
+
+          <!-- Featured 01 · NajdaAI -->
+          <article class="featured-card" data-reveal>
+            <div class="featured-preview">
+              <figure class="featured-shot">
+                <div class="featured-shot-window">
+                  <div class="shot-frame">
+                    <div class="browser-bar" aria-hidden="true">
+                      <span class="browser-dots"><i></i><i></i><i></i></span>
+                      <span class="browser-url">najdaai · landing page</span>
+                      <span class="browser-spacer"></span>
+                    </div>
+                    <div class="shot">
+                      <img src="assets/images/project-najda.webp" alt="NajdaAI landing page reading 'Smart Healthcare, Anytime, Anywhere' beside a friendly robot mascot, with Start Chatting and Emergency buttons" width="1000" height="639" loading="lazy" decoding="async">
+                    </div>
+                  </div>
+                </div>
+                <figcaption class="shot-badge"><span class="shot-badge-dot"></span> Real app UI · NajdaAI home</figcaption>
+              </figure>
+            </div>
+
+            <div class="featured-info">
+              <p class="project-meta">
+                <span class="project-index">01 / Featured</span>
+                <span class="meta-sep"></span>
+                <span>AI in Healthcare</span>
+              </p>
+              <h3>NajdaAI <span class="h3-ar" lang="ar" dir="rtl">نجدة</span></h3>
+              <p class="project-subtitle">AI medical triage assistant in Egyptian Arabic</p>
+              <p class="project-desc">
+                A triage assistant that helps people describe symptoms in plain Egyptian Arabic — by text or voice — for stroke, chest and heart, and breathing emergencies. Answers stay grounded in cited medical sources, and high-risk cases move into a focused emergency flow.
+              </p>
+              <p class="built-label">What I built</p>
+              <ul class="built-list">
+                <li>Built the <strong>React front end and FastAPI backend</strong> — JWT auth, user profiles, persistent chat sessions and the database schema.</li>
+                <li>Connected a <strong>RAG pipeline over WHO, AHA, NHS and CDC guidance</strong>, with clickable citations on grounded answers.</li>
+                <li>Shipped the <strong>emergency experience</strong>: Egyptian Arabic voice input, risk levels and a 60-second escalation countdown.</li>
+              </ul>
+              <ul class="tags" aria-label="Tech stack">
+                <li>React</li><li>Vite</li><li>Tailwind CSS</li><li>FastAPI</li><li>Gemini</li><li>Qdrant</li>
+              </ul>
+              <div class="project-links">
+                <a class="repo-pill" href="https://github.com/esraagomaa200/CacheAi" target="_blank" rel="noopener noreferrer" aria-label="NajdaAI source code on GitHub">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+                  <span>github.com/esraagomaa200/CacheAi</span>
+                  <svg class="icon repo-arrow" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured 02 · NexaCRM -->
+          <article class="featured-card" data-reveal>
+            <div class="featured-preview">
+              <figure class="featured-shot">
+                <div class="featured-shot-window">
+                  <div class="shot-frame">
+                    <div class="browser-bar" aria-hidden="true">
+                      <span class="browser-dots"><i></i><i></i><i></i></span>
+                      <span class="browser-url">nexacrm · dashboard</span>
+                      <span class="browser-spacer"></span>
+                    </div>
+                    <div class="shot">
+                      <img src="assets/images/project-nexacrm.webp" alt="NexaCRM dashboard showing total revenue, active orders, total customers, total products, a revenue trend chart and a top-products list from the demo account" width="1000" height="625" loading="lazy" decoding="async">
+                    </div>
+                  </div>
+                </div>
+                <figcaption class="shot-badge"><span class="shot-badge-dot"></span> Real app UI · demo account</figcaption>
+              </figure>
+            </div>
+
+            <div class="featured-info">
+              <p class="project-meta">
+                <span class="project-index">02 / Featured</span>
+                <span class="meta-sep"></span>
+                <span>SaaS · CRM</span>
+              </p>
+              <h3>NexaCRM</h3>
+              <p class="project-subtitle">Full-stack CRM dashboard for modern e-commerce</p>
+              <p class="project-desc">
+                A CRM for a small e-commerce business that brings customers, products, orders and analytics into one clean dashboard — with a Gemini AI assistant that answers questions from live database data.
+              </p>
+              <p class="built-label">What I built</p>
+              <ul class="built-list">
+                <li>Built the <strong>products, orders, customers and analytics pages</strong> with a clean, responsive dashboard experience.</li>
+                <li>Shaped the first <strong>Express + SQLite API</strong> and connected the interface to real business data.</li>
+                <li>Integrated a <strong>Gemini AI assistant</strong> that answers questions directly from the database.</li>
+              </ul>
+              <ul class="tags" aria-label="Tech stack">
+                <li>React</li><li>Tailwind CSS</li><li>Node.js</li><li>Express</li><li>SQLite</li><li>Gemini</li>
+              </ul>
+              <div class="project-links">
+                <a class="repo-pill" href="https://github.com/esraagomaa200/CRM" target="_blank" rel="noopener noreferrer" aria-label="NexaCRM source code on GitHub">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+                  <span>github.com/esraagomaa200/CRM</span>
+                  <svg class="icon repo-arrow" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /.featured-list -->
+
+        <div class="more-head" data-reveal>
+          <h3>More projects</h3>
+          <span class="line" aria-hidden="true"></span>
+          <span>06 more builds · 2025 — 2026</span>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 03 · DEPI Final Web Project -->
+          <article class="project-card" data-reveal>
+            <div class="project-preview">
+              <div class="shot-frame">
+                <div class="browser-bar" aria-hidden="true">
+                  <span class="browser-dots"><i></i><i></i><i></i></span>
+                  <span class="browser-url">sherwit · storefront</span>
+                  <span class="browser-spacer"></span>
+                </div>
+                <div class="shot">
+                  <img src="assets/images/project-depi.webp" alt="Sherwit teen-fashion storefront showing the top navigation and a featured Hen Mug product with its price and a Shop Now button" width="982" height="625" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <p class="project-meta">
+                <span class="project-index">03</span><span class="meta-sep"></span>
+                <span>E-Commerce</span><span class="meta-sep"></span>
+                <span class="project-badge">Team project</span>
+              </p>
+              <h3>DEPI Final Web Project</h3>
+              <p class="project-desc">
+                A collaborative e-commerce website with responsive storefront layouts and a complete admin suite. I owned the admin dashboard end to end — products, categories, brands, banners, orders and users — with authentication and protected routes.
+              </p>
+              <ul class="tags" aria-label="Tech stack">
+                <li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Express</li><li>MongoDB</li>
+              </ul>
+              <div class="project-links">
+                <a class="repo-pill" href="https://github.com/shaza-farrag/DEPI-Final-Web-Project" target="_blank" rel="noopener noreferrer" aria-label="DEPI Final Web Project source code on GitHub">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+                  <span>github.com/shaza-farrag/DEPI-Final-Web-Project</span>
+                  <svg class="icon repo-arrow" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 · ChefFest -->
+          <article class="project-card" data-reveal>
+            <div class="project-preview">
+              <div class="shot-frame">
+                <div class="browser-bar" aria-hidden="true">
+                  <span class="browser-dots"><i></i><i></i><i></i></span>
+                  <span class="browser-url">esraagomaa021.github.io/cheffest</span>
+                  <span class="browser-spacer"></span>
+                </div>
+                <div class="shot">
+                  <img src="assets/images/project-cheffest.webp" alt="ChefFest restaurant landing page showing a bold welcome headline beside a large burger photograph" width="900" height="562" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-meta">
+                <span class="project-index">04</span><span class="meta-sep"></span>
+                <span>Web Design</span><span class="meta-sep"></span>
+                <span class="project-badge"><span class="live-dot"></span> Live</span>
+              </p>
+              <h3>ChefFest Restaurant Website</h3>
+              <p class="project-desc">
+                A restaurant landing page designed to make people hungry — a bold hero, appetite-driven imagery, a responsive layout and a clean visual hierarchy from the first screen on.
+              </p>
+              <ul class="tags" aria-label="Tech stack">
+                <li>HTML</li><li>CSS</li><li>Responsive Design</li>
+              </ul>
+              <div class="project-links">
+                <a class="repo-pill" href="https://github.com/esraagomaa021/cheffest" target="_blank" rel="noopener noreferrer" aria-label="ChefFest source code on GitHub">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+                  <span>github.com/esraagomaa021/cheffest</span>
+                  <svg class="icon repo-arrow" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+                </a>
+                <a class="live-link" href="https://esraagomaa021.github.io/cheffest/" target="_blank" rel="noopener noreferrer" aria-label="Open ChefFest live demo">
+                  Live site
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 · LifeDrop -->
+          <article class="project-card" data-reveal>
+            <div class="project-preview">
+              <div class="life-stage">
+                <div class="life-copy">
+                  <span class="life-brand"><span class="life-drop" aria-hidden="true"></span> LifeDrop</span>
+                  <p class="life-tagline" dir="rtl" lang="ar">تبرع بالدم .. أنقذ حياة</p>
+                  <p class="life-caption">Welcome screen from the real Android build.</p>
+                  <div class="life-tags" aria-hidden="true"><span>Flutter</span><span>Firebase</span><span>FCM</span></div>
+                </div>
+                <div class="life-phone">
+                  <img src="assets/images/project-lifedrop.webp" alt="LifeDrop Android app welcome screen in Arabic with the blood-drop logo, tagline and buttons to log in or create an account" width="720" height="1600" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <p class="project-meta">
+                <span class="project-index">05</span><span class="meta-sep"></span>
+                <span>Mobile App</span><span class="meta-sep"></span>
+                <span class="project-badge">Social impact</span>
+              </p>
+              <h3>LifeDrop</h3>
+              <p class="project-desc">
+                A blood donation app for Egypt that turns urgent requests into nearby matches. People post what they need, donors are matched by blood type and distance, and push notifications close the loop.
+              </p>
+              <ul class="tags" aria-label="Tech stack">
+                <li>Flutter</li><li>Dart</li><li>Firebase</li><li>Firestore</li><li>FCM</li><li>Cloud Functions</li>
+              </ul>
+              <div class="project-links">
+                <span class="repo-pill is-private" aria-label="LifeDrop repository is not public yet">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+                  <span>GitHub repo — not public yet</span>
+                  <svg class="icon repo-arrow" aria-hidden="true"><use href="#i-lock"></use></svg>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06 · Walmart Recommendation System -->
+          <article class="project-card" data-reveal>
+            <div class="project-preview">
+              <div class="shot-frame">
+                <div class="browser-bar" aria-hidden="true">
+                  <span class="browser-dots"><i></i><i></i><i></i></span>
+                  <span class="browser-url">walmart-ai · search</span>
+                  <span class="browser-spacer"></span>
+                </div>
+                <div class="shot">
+                  <img src="assets/images/project-walmart.webp" alt="Walmart AI Recommendations app showing a search for Old Spice and a grid of recommended product cards with photos and ratings" width="1000" height="625" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <p class="project-meta">
+                <span class="project-index">06</span><span class="meta-sep"></span>
+                <span>Machine Learning</span><span class="meta-sep"></span>
+                <span class="project-badge">Python · Flask</span>
+              </p>
+              <h3>Walmart Recommendation System</h3>
+              <p class="project-desc">
+                A content-based product recommender that reads the Walmart product-review dataset and suggests similar items using TF-IDF and cosine similarity — served through a small Flask demo app.
+              </p>
+              <ul class="tags" aria-label="Tech stack">
+                <li>Python</li><li>Flask</li><li>TF-IDF</li><li>Cosine Similarity</li><li>pandas</li><li>NLTK</li>
+              </ul>
+              <div class="project-links">
+                <a class="repo-pill" href="https://github.com/esraagomaa200/Walmart-Recommendation-System" target="_blank" rel="noopener noreferrer" aria-label="Walmart Recommendation System source code on GitHub">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+                  <span>github.com/esraagomaa200/Walmart-Recommendation-System</span>
+                  <svg class="icon repo-arrow" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 07 · To-Do List Web App -->
+          <article class="project-card" data-reveal>
+            <div class="project-preview">
+              <div class="shot-frame">
+                <div class="browser-bar" aria-hidden="true">
+                  <span class="browser-dots"><i></i><i></i><i></i></span>
+                  <span class="browser-url">esraagomaa021.github.io/to-do-list</span>
+                  <span class="browser-spacer"></span>
+                </div>
+                <div class="shot">
+                  <img src="assets/images/project-todo.webp" alt="To-Do List web app with a clean pink interface for adding, completing and deleting tasks" width="900" height="562" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-meta">
+                <span class="project-index">07</span><span class="meta-sep"></span>
+                <span>Front-End Development</span><span class="meta-sep"></span>
+                <span class="project-badge"><span class="live-dot"></span> Live</span>
+              </p>
+              <h3>To-Do List Web App</h3>
+              <p class="project-desc">
+                A focused task manager built with vanilla JavaScript. Add a task, hit Enter, tick it off or remove it — wrapped in a clean pink interface that stays out of your way.
+              </p>
+              <ul class="tags" aria-label="Tech stack">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a class="repo-pill" href="https://github.com/esraagomaa021/to-do-list" target="_blank" rel="noopener noreferrer" aria-label="To-Do List Web App source code on GitHub">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+                  <span>github.com/esraagomaa021/to-do-list</span>
+                  <svg class="icon repo-arrow" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+                </a>
+                <a class="live-link" href="https://esraagomaa021.github.io/to-do-list/" target="_blank" rel="noopener noreferrer" aria-label="Open To-Do List live demo">
+                  Live site
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 08 · Ganna Eldahdoh Portfolio -->
+          <article class="project-card" data-reveal>
+            <div class="project-preview">
+              <div class="shot-frame">
+                <div class="browser-bar" aria-hidden="true">
+                  <span class="browser-dots"><i></i><i></i><i></i></span>
+                  <span class="browser-url">esraagomaa200.github.io/Ganna_Eldahaoh_Protifilio</span>
+                  <span class="browser-spacer"></span>
+                </div>
+                <div class="shot">
+                  <img src="assets/images/project-ganna.webp" alt="Dark and gold personal portfolio website designed for Flutter developer Ganna Eldahdoh" width="900" height="562" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-meta">
+                <span class="project-index">08</span><span class="meta-sep"></span>
+                <span>Portfolio · UI Design</span><span class="meta-sep"></span>
+                <span class="project-badge"><span class="live-dot"></span> Live</span>
+              </p>
+              <h3>Ganna Eldahdoh Portfolio</h3>
+              <p class="project-desc">
+                A moody black-and-gold personal portfolio crafted for Flutter developer Ganna Eldahdoh — hero, about, services and contact sections with a confident, polished identity from top to bottom.
+              </p>
+              <ul class="tags" aria-label="Tech stack">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a class="repo-pill" href="https://github.com/esraagomaa200/Ganna_Eldahaoh_Protifilio" target="_blank" rel="noopener noreferrer" aria-label="Ganna Eldahdoh Portfolio source code on GitHub">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+                  <span>github.com/esraagomaa200/Ganna_Eldahaoh_Protifilio</span>
+                  <svg class="icon repo-arrow" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+                </a>
+                <a class="live-link" href="https://esraagomaa200.github.io/Ganna_Eldahaoh_Protifilio/" target="_blank" rel="noopener noreferrer" aria-label="Open Ganna Eldahdoh Portfolio live site">
+                  Live site
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section class="section journey" id="journey">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="section-label"><span class="label-num">05</span> Journey</p>
+            <h2>A path shaped by <em>curiosity.</em></h2>
+          </div>
+          <p class="section-intro">
+            Training, internships, university and community work — each step added a new lens for building better products.
+          </p>
+        </div>
+
+        <div class="journey-grid">
+          <div class="journey-col" data-reveal>
+            <h3 class="journey-col-title">Experience &amp; training</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-date">Aug 2026 — Oct 2026</span>
+                <h3>Front-End Development Trainee</h3>
+                <p class="timeline-org">Gig Skill Boost Program · Nile University</p>
+                <p class="timeline-desc">Completed the Front-End Development course offered by Nile University and funded by Banque Misr Foundation, strengthening my practical front-end foundations.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">Apr 2026 — Jun 2026</span>
+                <h3>Front-End React Intern</h3>
+                <p class="timeline-org">Afaaqwar</p>
+                <p class="timeline-desc">Built real-world React projects with responsive, interactive interfaces — working with reusable components, Git &amp; GitHub, API integration and performance optimization.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">Dec 2025 — Jul 2026</span>
+                <h3>Front-End (React) Trainee</h3>
+                <p class="timeline-org">DEPI · Digital Egypt Pioneers Initiative</p>
+                <p class="timeline-desc">Trained in building responsive interfaces and reusable components with React, collaborating on team projects and shipping a full e-commerce graduation project.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">Aug 2025 — Sep 2025</span>
+                <h3>Python Web Development Trainee</h3>
+                <p class="timeline-org">ITI · Information Technology Institute</p>
+                <p class="timeline-desc">Developed dynamic Python web applications, connecting backend logic with the front end and learning how full web systems fit together.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">Jul 2025 — Aug 2025</span>
+                <h3>CS50 Trainee</h3>
+                <p class="timeline-org">ITI · Information Technology Institute</p>
+                <p class="timeline-desc">Sharpened my computer science fundamentals — algorithms, data structures, problem-solving and the programming habits behind clean code.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">2024 — 2025</span>
+                <h3>Media Member</h3>
+                <p class="timeline-org">Enactus</p>
+                <p class="timeline-desc">Created digital media content and supported branding and promotional activities — my first taste of blending technology with visual storytelling.</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="journey-col" data-reveal>
+            <h3 class="journey-col-title">Education</h3>
+            <div class="edu-card">
+              <div class="edu-top">
+                <span class="edu-icon" aria-hidden="true"><svg class="icon"><use href="#i-cap"></use></svg></span>
+                <span class="edu-years">2023 — 2027</span>
+              </div>
+              <h3>B.Sc. in Management Technology &amp; Information Systems</h3>
+              <p class="edu-school">Port Said University · Port Said, Egypt</p>
+              <div class="edu-tags">
+                <span>Information Systems</span><span>Management Technology</span><span>Problem Solving</span>
+              </div>
+            </div>
+
+            <div class="cred-panel">
+              <p class="panel-title"><svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg> Certificates &amp; hackathons</p>
+              <ul class="cred-list">
+                <li>
+                  <span class="cred-bullet" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
+                  <div><b>Mint &amp; EGBank Hackathon</b><span class="cred-meta">Dec 3 – 5, 2026</span></div>
+                </li>
+                <li>
+                  <span class="cred-bullet" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
+                  <div><b>Tech Tank Hackathon</b><span class="cred-meta">Damietta · Sep 26 – Oct 1, 2026</span></div>
+                </li>
+                <li>
+                  <span class="cred-bullet" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
+                  <div><b>AI Hackathons</b><span class="cred-meta">Orange Digital Center &amp; Creativa · Aug 16 – 20, 2026</span></div>
+                </li>
+                <li>
+                  <span class="cred-bullet" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
+                  <div><b>Front-End Development Certificate</b><span class="cred-meta">Gig Skill Boost Program, Nile University · Aug – Oct 2026</span></div>
+                </li>
+                <li>
+                  <span class="cred-bullet" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
+                  <div><b>Front-End Development (React) Certificate</b><span class="cred-meta">DEPI · Dec 2025 – Jul 2026</span></div>
+                </li>
+                <li>
+                  <span class="cred-bullet" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
+                  <div><b>Front-End React Internship Certificate</b><span class="cred-meta">Afaaqwar · Apr – Jun 2026</span></div>
+                </li>
+                <li>
+                  <span class="cred-bullet" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
+                  <div><b>Python Web Development Certificate</b><span class="cred-meta">ITI · Aug – Sep 2025</span></div>
+                </li>
+                <li>
+                  <span class="cred-bullet" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
+                  <div><b>Introduction to Computer Science (CS50) Certificate</b><span class="cred-meta">ITI · Jul – Aug 2025</span></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-top">
+          <div data-reveal>
+            <p class="section-label"><span class="label-num">06</span> Contact</p>
+            <h2>Have an idea?<br><em>Let's build it.</em></h2>
+          </div>
+          <div class="contact-intro" data-reveal>
+            <p>
+              I'm open to internships, junior front-end roles and freelance projects — remote or based in Egypt. Tell me what you're working on and I'll get back to you as soon as I can.
+            </p>
+            <div class="contact-cta">
+              <a class="btn btn-accent" href="mailto:esraagomaaabdelaziz@gmail.com?subject=Hello%20Esraa%20%E2%80%94%20project%20inquiry">
+                <svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg>
+                Send an email
+              </a>
+              <a class="btn btn-ghost-light" href="assets/files/Esraa_Gomaa_CV.pdf" download>
+                <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+                Download CV
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-panel" data-reveal>
+          <div class="contact-email">
+            <p class="panel-kicker">Email me directly</p>
+            <div class="email-line">
+              <a href="mailto:esraagomaaabdelaziz@gmail.com">esraagomaaabdelaziz@gmail.com</a>
+              <button class="copy-btn" id="copy-email" data-email="esraagomaaabdelaziz@gmail.com" type="button" aria-label="Copy email address to clipboard">
+                <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg>
+                <span>Copy</span>
+              </button>
+            </div>
+            <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="contact-details">
+            <a class="contact-item" href="tel:+201225929912">
+              <span class="ci-icon" aria-hidden="true"><svg class="icon"><use href="#i-phone"></use></svg></span>
+              <div><small>Phone / WhatsApp</small><b>+20 122 592 9912</b></div>
+            </a>
+            <div class="contact-item">
+              <span class="ci-icon" aria-hidden="true"><svg class="icon"><use href="#i-pin"></use></svg></span>
+              <div><small>Location</small><b>Damietta, Egypt · open to remote</b></div>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon" aria-hidden="true"><svg class="icon"><use href="#i-briefcase"></use></svg></span>
+              <div><small>Availability</small><b>Internships &amp; junior front-end roles</b></div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <p class="panel-kicker">Find me online</p>
+            <div class="social-row">
+              <a href="https://github.com/esraagomaa200" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg> GitHub
+              </a>
+              <a href="https://www.linkedin.com/in/esraagomaa20/" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg> LinkedIn
+              </a>
+              <a href="https://www.instagram.com/esraa_gomaa_11" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg> Instagram
+              </a>
+              <a href="https://www.facebook.com/share/18ECgBvEn9/" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true"><use href="#i-facebook"></use></svg> Facebook
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#top" aria-label="Esraa Gomaa — back to top">
+        <span class="logo-word">esraa</span><span class="logo-dot">.</span>
+      </a>
+      <p class="footer-note">© 2026 Esraa Gomaa. Designed &amp; built with care. <span>Front-End Developer · Damietta, Egypt</span></p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+  </button>
+
+  <script src="assets/js/main.js?v=4"></script>
+</body>
+</html>
