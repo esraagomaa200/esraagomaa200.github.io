@@ -156,6 +156,9 @@ html[data-theme="dark"] .featured-shot-window {
 html[data-theme="dark"] .shot-badge { box-shadow: 0 18px 28px -20px rgba(0, 0, 0, 0.8); }
 html[data-theme="dark"] .project-badge { background: rgba(243, 238, 227, 0.06); }
 html[data-theme="dark"] .live-link { border-bottom-color: rgba(243, 238, 227, 0.25); }
+html[data-theme="dark"] .live-link.is-demo { border-color: rgba(243, 238, 227, 0.24); background: rgba(241, 91, 54, 0.1); }
+html[data-theme="dark"] .live-link.is-demo:hover { border-color: var(--accent); background: rgba(241, 91, 54, 0.18); }
+html[data-theme="dark"] .demo-tag { background: rgba(241, 91, 54, 0.2); border-color: rgba(241, 91, 54, 0.45); color: #ffb59e; }
 html[data-theme="dark"] .repo-pill.is-private,
 html[data-theme="dark"] .repo-pill.is-private:hover {
   border-color: rgba(243, 238, 227, 0.22);

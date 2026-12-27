@@ -52,7 +52,20 @@ All eight `assets/images/project-*.webp` files are real captures of the real pro
 | Walmart Recommendation System | Locally run Flask app after a real "Old Spice" search |
 | LifeDrop | Real Android debug build running on an emulator, welcome screen |
 
-Links are kept truthful: each card links only to a repository that exists publicly. **LifeDrop** is a private repository, so its card shows a non-clickable “GitHub repo — not public yet” pill instead of a link. Projects without a public live demo do not show a “Live site” link.
+Links are kept truthful: each card links only to a repository that exists publicly. **LifeDrop** is a private repository, so its card shows a non-clickable “GitHub repo — not public yet” pill instead of a link.
+
+### Live links
+
+| Project | Link | What runs there |
+| --- | --- | --- |
+| ChefFest | `esraagomaa021.github.io/cheffest/` | Live site — the original static website |
+| To-Do List | `esraagomaa021.github.io/to-do-list/` | Live site — the original app |
+| Ganna Eldahaoh Portfolio | `esraagomaa200.github.io/Ganna_Eldahaoh_Protifilio/` | Live site — the original portfolio |
+| NexaCRM | `esraagomaa200.github.io/nexacrm-demo/` | **Interactive demo** (`is-demo` link, marked “Demo”): the real dashboard UI with an in-browser backend seeded from the real `crm.db`; sign-in, products, orders, customers and analytics work. The AI assistant is a rule-based stand-in, not Gemini. |
+| DEPI Final Web Project | `esraagomaa200.github.io/depi-store-demo/` | **Interactive demo** (storefront only): 195 real catalogue products with search, categories, cart and demo sign-in saved in `localStorage`. Checkout / payments and the admin dashboard are switched off and say so in the UI. |
+| Walmart Recommendation System | `esraagomaa200.github.io/walmart-recommender-demo/` | **Interactive demo**: the same TF-IDF + cosine-similarity results, precomputed in Python from 5,000 products and running as a static site in the browser. |
+
+Demo cards keep their GitHub repository link and add a `.live-link.is-demo` pill with a `.demo-tag` and a short `.demo-note` explaining what is simulated. NajdaAI (needs a FastAPI + Gemini backend) and LifeDrop (private) have no live link.
 
 ---
 
