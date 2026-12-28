@@ -43,7 +43,7 @@ All eight `assets/images/project-*.webp` files are real captures of the real pro
 
 | Project | Screenshot source |
 | --- | --- |
-| ChefFest | Live site, `esraagomaa021.github.io/cheffest` |
+| ChefFest | Live site, `esraagomaa200.github.io/cheffest` |
 | To-Do List | Live site, `esraagomaa021.github.io/to-do-list` |
 | Ganna Eldahaoh Portfolio | Live site, `esraagomaa200.github.io/Ganna_Eldahaoh_Protifilio` |
 | NajdaAI | Locally run React + FastAPI build, landing page |
@@ -58,7 +58,7 @@ Links are kept truthful: each card links only to a repository that exists public
 
 | Project | Link | What runs there |
 | --- | --- | --- |
-| ChefFest | `esraagomaa021.github.io/cheffest/` | Live site — the original static website |
+| ChefFest | `esraagomaa200.github.io/cheffest/` | Live site — rebuilt responsive static website: filterable menu + live search, `localStorage` cart drawer, story/map dialogs. Checkout, the newsletter and the kitchen video are labelled demo-only in the UI (no backend). |
 | To-Do List | `esraagomaa021.github.io/to-do-list/` | Live site — the original app |
 | Ganna Eldahaoh Portfolio | `esraagomaa200.github.io/Ganna_Eldahaoh_Protifilio/` | Live site — the original portfolio |
 | NexaCRM | `esraagomaa200.github.io/nexacrm-demo/` | **Interactive demo** (`is-demo` link, marked “Demo”): the real dashboard UI with an in-browser backend seeded from the real `crm.db`; sign-in, products, orders, customers and analytics work. The AI assistant is a rule-based stand-in, not Gemini. |
